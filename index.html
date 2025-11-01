@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Spline Web SDK -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.62/build/spline-viewer.js"></script>
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="logo-glow">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Spline 3D -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <!-- Spline 3D Scene - Replace with your Spline scene URL -->
+            <spline-viewer 
+                url="https://prod.spline.design/YOUR_SCENE_URL.splinecode"
+                id="spline-hero">
+            </spline-viewer>
+            <!-- Fallback animated gradient if Spline not available -->
+            <div class="animated-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="typewriter-text">Hello, I'm <span class="gradient-text">Abhishek Kini</span></h1>
+                <p class="reveal-text">Creative Developer & Designer</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary glassy-button">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary icon-slide-button">
+                        <span>Get In Touch</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title reveal-text">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="tilt-card">
+                        <img src="profile.jpg" alt="Abhishek Kini" class="profile-image">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="reveal-text">
+                        I'm a passionate developer and designer who loves creating 
+                        beautiful and functional digital experiences. With expertise 
+                        in modern web technologies, I bring ideas to life through 
+                        code and creativity.
+                    </p>
+                    <p class="reveal-text">
+                        When I'm not coding, I enjoy exploring new technologies, 
+                        contributing to open-source projects, and sharing knowledge 
+                        with the community.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Scrolling Tech Banner -->
+            <div class="tech-scroll-container">
+                <div class="tech-scroll-track">
+                    <div class="tech-block java-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8.851 18.56s-2.478 1.023-4.163-.245c-1.684-1.268.233-2.53.233-2.53s-.583-.466.233-1.164c.7-.614 2.089-.233 3.034.245.42.214.747.412.985.574-.816-1.748-.322-3.376 1.164-4.744 1.322-1.24 2.089-1.268 2.89-.583 1.005.862 1.445 1.747 1.445 2.916 0 .776-.164 1.909-.82 3.262-1.189 2.465-3.377 5.035-5.888 5.76-.233.07-.466.116-.7.14zm-1.747-2.52c-.77-.35-1.326-.932-1.862-1.66-.014-.015-.03-.024-.045-.04.014.014.03.025.045.04-.467-.493-.895-.982-1.285-1.478.467.682 1.026 1.293 1.66 1.827.72.595 1.59 1.05 2.447 1.32z"/>
+                            <path d="M18.692 21.77c2.047 1.892 4.888.35 4.888.35s1.026.817.35 2.048c-.676 1.23-2.33 1.792-3.377 1.396-.583-.233-1.026-.525-1.396-.932-2.33 1.747-5.888 1.514-7.357.058-1.51-1.514-1.707-3.965-.525-5.888.952-1.56 2.33-2.606 3.73-3.088.233-.07.467-.128.7-.175-.467-.14-.932-.28-1.396-.407-3.377-.955-6.464-.35-8.978 1.33-.35.233-.665.466-.955.7.7-3.846 4.618-6.464 8.978-6.464 2.33 0 4.43.932 6.028 2.447 1.03.95 1.747 2.048 2.184 3.262.14.408.233.815.292 1.223-.35.117-.7.233-1.05.35z"/>
+                        </svg>
+                        <span>JAVA</span>
+                    </div>
+                    <div class="tech-block spring-boot-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                        </svg>
+                        <span>SPRING BOOT</span>
+                    </div>
+                    <div class="tech-block mysql-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"/>
+                            <path d="M12 6C9.79 6 8 7.79 8 10C8 12.21 9.79 14 12 14C14.21 14 16 12.21 16 10C16 7.79 14.21 6 12 6Z"/>
+                        </svg>
+                        <span>MYSQL</span>
+                    </div>
+                    <div class="tech-block figma-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="6" height="9"/>
+                            <rect x="9" y="3" width="6" height="6"/>
+                            <rect x="9" y="12" width="6" height="9"/>
+                            <rect x="15" y="9" width="6" height="6"/>
+                        </svg>
+                        <span>FIGMA</span>
+                    </div>
+                    <div class="tech-block prototyping-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 9H15V15H9Z"/>
+                        </svg>
+                        <span>PROTOTYPING</span>
+                    </div>
+                    <div class="tech-block ai-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6V12L16 14"/>
+                        </svg>
+                        <span>AI</span>
+                    </div>
+                    <div class="tech-block ml-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                        </svg>
+                        <span>MACHINE LEARNING</span>
+                    </div>
+                    <div class="tech-block yolo-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 12H21M12 3V21"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                        <span>YOLO</span>
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="tech-block java-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8.851 18.56s-2.478 1.023-4.163-.245c-1.684-1.268.233-2.53.233-2.53s-.583-.466.233-1.164c.7-.614 2.089-.233 3.034.245.42.214.747.412.985.574-.816-1.748-.322-3.376 1.164-4.744 1.322-1.24 2.089-1.268 2.89-.583 1.005.862 1.445 1.747 1.445 2.916 0 .776-.164 1.909-.82 3.262-1.189 2.465-3.377 5.035-5.888 5.76-.233.07-.466.116-.7.14zm-1.747-2.52c-.77-.35-1.326-.932-1.862-1.66-.014-.015-.03-.024-.045-.04.014.014.03.025.045.04-.467-.493-.895-.982-1.285-1.478.467.682 1.026 1.293 1.66 1.827.72.595 1.59 1.05 2.447 1.32z"/>
+                            <path d="M18.692 21.77c2.047 1.892 4.888.35 4.888.35s1.026.817.35 2.048c-.676 1.23-2.33 1.792-3.377 1.396-.583-.233-1.026-.525-1.396-.932-2.33 1.747-5.888 1.514-7.357.058-1.51-1.514-1.707-3.965-.525-5.888.952-1.56 2.33-2.606 3.73-3.088.233-.07.467-.128.7-.175-.467-.14-.932-.28-1.396-.407-3.377-.955-6.464-.35-8.978 1.33-.35.233-.665.466-.955.7.7-3.846 4.618-6.464 8.978-6.464 2.33 0 4.43.932 6.028 2.447 1.03.95 1.747 2.048 2.184 3.262.14.408.233.815.292 1.223-.35.117-.7.233-1.05.35z"/>
+                        </svg>
+                        <span>JAVA</span>
+                    </div>
+                    <div class="tech-block spring-boot-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                        </svg>
+                        <span>SPRING BOOT</span>
+                    </div>
+                    <div class="tech-block mysql-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"/>
+                            <path d="M12 6C9.79 6 8 7.79 8 10C8 12.21 9.79 14 12 14C14.21 14 16 12.21 16 10C16 7.79 14.21 6 12 6Z"/>
+                        </svg>
+                        <span>MYSQL</span>
+                    </div>
+                    <div class="tech-block figma-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="6" height="9"/>
+                            <rect x="9" y="3" width="6" height="6"/>
+                            <rect x="9" y="12" width="6" height="9"/>
+                            <rect x="15" y="9" width="6" height="6"/>
+                        </svg>
+                        <span>FIGMA</span>
+                    </div>
+                    <div class="tech-block prototyping-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 9H15V15H9Z"/>
+                        </svg>
+                        <span>PROTOTYPING</span>
+                    </div>
+                    <div class="tech-block ai-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6V12L16 14"/>
+                        </svg>
+                        <span>AI</span>
+                    </div>
+                    <div class="tech-block ml-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                        </svg>
+                        <span>MACHINE LEARNING</span>
+                    </div>
+                    <div class="tech-block yolo-block">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 12H21M12 3V21"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                        <span>YOLO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title reveal-text">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript, Progressive Web Apps</p>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Backend</h3>
+                    <p>Java, Spring Boot, C, PostgreSQL,MySQL</p>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">📱</div>
+                    <h3>Mobile</h3>
+                    <p>Flutter</p>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Figma, Canva, Prototyping, UI/UX Designing, Photogrammetry</p>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">🚀</div>
+                    <h3>Tools & Version Control</h3>
+                    <p>Git & GitHub</p>
+                </div>
+                <div class="skill-card tilt-card">
+                    <div class="skill-icon">🤖</div>
+                    <h3>Machine Learning</h3>
+                    <p>Machine Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title reveal-text">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card tilt-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://www.figma.com/community/file/1566383802928900955" target="_blank" class="project-link">View Project</a>
+                        </div>
+                        <img src="janatattva-project.jpg.png" alt="JanaTattva Library Management System" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <h3>JanaTattva Library Management System UI</h3>
+                        <p>A modern library management system with role-based dashboards for members and staff, featuring book transactions, fines management, and notifications.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                            <span>HTML/CSS/JS</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card tilt-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://www.figma.com/community/file/1566381371841033032" target="_blank" class="project-link">View Project</a>
+                        </div>
+                        <img src="pet-app-project.png" alt="Simple Animal Rescue App" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <h3>Simple Animal Rescue App UI</h3>
+                        <p>A user-friendly application designed to help connect rescued animals with loving homes, featuring intuitive UI/UX design.</p>
+                        <div class="project-tags">
+                            <span>Figma</span>
+                            <span>UI/UX Design</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card tilt-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://un-tangle.vercel.app/#soc-comm" target="_blank" class="project-link">View Project</a>
+                        </div>
+                        <img src="ieee-project.png" alt="IEEE Branch Communication Web UI" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <h3>IEEE Branch Communication Web UI</h3>
+                        <p>A modern web interface for IEEE Student Branch communication and collaboration, featuring society sections, events, and member management.</p>
+                        <div class="project-tags">
+                            <span>Web Development</span>
+                            <span>UI/UX Design</span>
+                            <span>HTML/CSS/JS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal-text">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="reveal-text">
+                        I'm always open to discussing new projects, creative ideas, 
+                        or opportunities to be part of your vision.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:abhishekkini.2005@gmail.com" class="contact-link glassy-button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                            </svg>
+                            <span>abhishekkini.2005@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhishek-kini-181669287/" target="_blank" class="contact-link glassy-button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/heynameisabhi" target="_blank" class="contact-link glassy-button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary icon-slide-button">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Abhishek Kini. Built with passion and modern web technologies.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
